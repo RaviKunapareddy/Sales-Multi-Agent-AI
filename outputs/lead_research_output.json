@@ -1,0 +1,55 @@
+{
+    "lead_quality_indicators": {
+        "behavioral": [
+            {
+                "metric": "Website visits per week",
+                "threshold": ">5 visits",
+                "importance": 0.9
+            },
+            {
+                "metric": "Average time on site per session",
+                "threshold": ">900 seconds",
+                "importance": 0.85
+            },
+            {
+                "metric": "Pages viewed per visit",
+                "threshold": ">3 pages",
+                "importance": 0.75
+            },
+            {
+                "metric": "Overall engagement score",
+                "threshold": ">8.0",
+                "importance": 0.8
+            }
+        ],
+        "demographic": [
+            {
+                "metric": "Traffic source",
+                "threshold": "Referral or Organic Search",
+                "importance": 0.85
+            }
+        ]
+    },
+    "engagement_recommendations": [
+        {
+            "segment": "Referral traffic leads",
+            "strategy": "Immediate sales contact with referral partner notification",
+            "expected_impact": 0.88
+        },
+        {
+            "segment": "Multi-visit high engagement leads",
+            "strategy": "Priority sales outreach within 24 hours",
+            "expected_impact": 0.82
+        },
+        {
+            "segment": "Organic Search and Google leads with deep engagement",
+            "strategy": "Automated nurturing sequence with sales handoff after 3+ visits",
+            "expected_impact": 0.75
+        },
+        {
+            "segment": "Leads with 5+ visits and 900+ seconds time on site",
+            "strategy": "Direct sales contact with personalized follow-up",
+            "expected_impact": 0.79
+        }
+    ]
+}

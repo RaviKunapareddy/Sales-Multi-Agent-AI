@@ -1,0 +1,125 @@
+<div class="flex h-screen w-full">
+    <div
+        class="hidden lg:flex w-1/2 bg-background-black relative border-r border-white/5 flex-col justify-between p-16">
+        <div class="grid-pattern absolute inset-0 opacity-40"></div>
+        <div class="relative z-10">
+            <div class="flex flex-col gap-2">
+                <p class="font-mono text-[11px] uppercase tracking-[0.4em] text-white/60">System Protocol Active</p>
+                <div class="flex items-center gap-4">
+                    <span class="font-mono text-[12px] text-white uppercase tracking-widest font-bold">System
+                        v4.0.1</span>
+                    <div class="h-[1px] w-24 bg-primary"></div>
+                </div>
+            </div>
+        </div>
+        <div class="relative z-10">
+            <h1
+                class="vertical-text text-[12rem] font-bold tracking-tighter text-white uppercase leading-none select-none opacity-90">
+                LeadMind
+            </h1>
+        </div>
+        <div class="relative z-10 flex flex-col gap-6">
+            <div class="w-full h-[1px] bg-white/10"></div>
+            <div class="flex justify-between items-end">
+                <p class="font-mono text-[11px] text-white/40 uppercase leading-relaxed max-w-[280px]">
+                    Cryptographic handshake initiated. Administrative privileges pending final validation.
+                </p>
+                <div class="flex flex-col items-end font-mono text-[11px] text-primary">
+                    <span>LAT: 38.8977° N</span>
+                    <span>LON: 77.0365° W</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="w-full lg:w-1/2 bg-background-white h-screen flex flex-col relative">
+        <div class="flex items-center justify-between p-8 border-b border-gray-100">
+            <div class="flex items-center gap-4">
+                <div class="w-2 h-2 bg-primary"></div>
+                <span class="font-mono text-xs font-bold uppercase tracking-widest text-gray-400">Security Stage
+                    03</span>
+            </div>
+            <div class="flex items-center gap-8 font-mono text-[10px] font-bold uppercase tracking-widest">
+                <div class="flex flex-col items-end opacity-30">
+                    <span>Stage 01</span>
+                    <span class="text-[8px]">Complete</span>
+                </div>
+                <div class="flex flex-col items-end opacity-30">
+                    <span>Stage 02</span>
+                    <span class="text-[8px]">Complete</span>
+                </div>
+                <div class="flex flex-col items-end text-primary">
+                    <span>Stage 03</span>
+                    <span class="text-[8px]">Active</span>
+                </div>
+            </div>
+        </div>
+        <div class="flex-1 flex flex-col justify-center px-12 lg:px-24 max-w-3xl mx-auto w-full">
+            <div class="mb-12">
+                <h2 class="text-6xl font-bold text-black uppercase tracking-tight mb-4 leading-none">
+                    Secure Your<br />Workspace
+                </h2>
+                <p class="font-sans text-gray-500 text-xl font-light">
+                    Final step: Define your administrative access credentials.
+                </p>
+            </div>
+            <form class="space-y-8">
+                <div class="relative">
+                    <label class="block font-mono text-[10px] font-bold text-black uppercase tracking-[0.2em] mb-3">
+                        Password
+                    </label>
+                    <input
+                        class="w-full h-16 border border-black rounded-none px-6 font-mono text-sm tracking-widest bg-transparent focus:ring-0 placeholder:text-gray-200"
+                        placeholder="••••••••••••" type="password" />
+                    <div class="mt-2 flex gap-1">
+                        <div class="h-1 flex-1 bg-primary"></div>
+                        <div class="h-1 flex-1 bg-primary"></div>
+                        <div class="h-1 flex-1 bg-primary"></div>
+                        <div class="h-1 flex-1 bg-gray-100"></div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <label class="block font-mono text-[10px] font-bold text-black uppercase tracking-[0.2em] mb-3">
+                        Confirm Password
+                    </label>
+                    <input
+                        class="w-full h-16 border border-black rounded-none px-6 font-mono text-sm tracking-widest bg-transparent focus:ring-0 placeholder:text-gray-200"
+                        placeholder="••••••••••••" type="password" />
+                </div>
+                <div class="pt-12 flex flex-col gap-6">
+                    <button
+                        class="w-full h-20 bg-primary text-white font-display font-bold text-xl uppercase tracking-[0.1em] flex items-center justify-center gap-4 transition-all hover:-translate-y-1 hover:-translate-x-1 active:translate-x-0 active:translate-y-0 brutalist-shadow border-2 border-black"
+                        type="submit">
+                        Create Account
+                        <span class="material-symbols-outlined font-bold">arrow_forward</span>
+                    </button>
+                    <div class="flex justify-center">
+                        <a class="font-mono text-xs font-bold text-gray-400 hover:text-black transition-colors uppercase tracking-widest flex items-center gap-2"
+                            href="#">
+                            <span class="material-symbols-outlined text-sm">arrow_back</span>
+                            Back to Stage 02
+                        </a>
+                    </div>
+                </div>
+            </form>
+        </div>
+        <div class="p-8 mt-auto border-t border-gray-100 flex justify-between items-center">
+            <div class="flex gap-12">
+                <div class="flex flex-col">
+                    <span class="font-mono text-[8px] uppercase text-gray-400 tracking-tighter">Encryption</span>
+                    <span class="font-mono text-[10px] font-bold text-black uppercase">AES-256-GCM</span>
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-mono text-[8px] uppercase text-gray-400 tracking-tighter">Handshake</span>
+                    <span class="font-mono text-[10px] font-bold text-black uppercase">Verified</span>
+                </div>
+            </div>
+            <div class="flex items-center gap-3">
+                <img alt="Security certification" class="h-5 opacity-20"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAV1MCjGHqGVuhCiWfdShFzfHAJHmkF0BpWbt7oxCqJB7vM3Q-uRPbN-zfzkYcuYMIJAkEPUERMclwcQxSG4RI43odfoOPDQNbGxPSb7Wyww5A0EZL7j_o12FY3Fkg5JdmACbf2mqSwDh3li-eSVKf0tixugzPxHxu_V1fdTuK8B_z1xWSJDznFJDRgjkVw0s-HpilpAz2cQsFzlxn1QYFKzg09vJWxCSLHiYwggmeMBpFt0I2LtTfThgNnnTWElgreDqPU0ioUjNQt" />
+                <span class="w-[1px] h-4 bg-gray-200"></span>
+                <span class="font-mono text-[10px] text-gray-400 font-bold uppercase tracking-widest">Global Ops
+                    Command</span>
+            </div>
+        </div>
+    </div>
+</div>
